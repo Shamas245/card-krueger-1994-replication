@@ -1,0 +1,22 @@
+# Data files - not included in repository
+data/public.dat
+data/codebook
+data/survey1.nj
+data/survey2.nj
+data/check.sas
+data/read.me
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code settings
+.vscode/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
